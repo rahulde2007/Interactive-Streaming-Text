@@ -53,7 +53,8 @@ body {
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
-  bottom: 20px;
+  /* Match the top inset of the 8-line text block raised by 28px. */
+  bottom: calc(50% - 72.8px - 28px);
   height: 36px;
   padding: 6px 12px;
   border: 0;
