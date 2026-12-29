@@ -9,8 +9,8 @@
 <body>
   <main class="component-shell" aria-label="Streaming text demo">
     <div class="p30-block" data-proto-stream aria-live="polite">Animating mask-position never composites — it repaints the element. And the element being repainted sits inside a displacement chain, so the whole filter re-executes on the CPU each frame. That compounds: it isn't one cost, it's the repaint feeding the filter.</div>
+    <button class="btn-animate" id="streamReplay" type="button">Animate</button>
   </main>
-  <button class="animate-button" id="streamReplay" type="button">Animate</button>
   <script src="script.js"></script>
 </body>
 </html>
